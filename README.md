@@ -1,0 +1,1 @@
+# arduino-mock-core-packages
