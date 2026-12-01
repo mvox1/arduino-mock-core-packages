@@ -1,0 +1,33 @@
+{
+    "packages":  [
+                     {
+                         "name":  "arduino_mock_core",
+                         "maintainer":  "mvox1",
+                         "websiteURL":  "https://github.com/mvox1/arduino-mock-core-packages",
+                         "email":  "mvox1@users.noreply.github.com",
+                         "platforms":  [
+                                           {
+                                               "name":  "Arduino Mock Core",
+                                               "architecture":  "mock",
+                                               "version":  "0.1.0",
+                                               "category":  "Contributed",
+                                               "url":  "https://github.com/mvox1/arduino-mock-core-packages/releases/download/v0.1.0/arduino_mock_core-0.1.0.zip",
+                                               "archiveFileName":  "arduino_mock_core-0.1.0.zip",
+                                               "boards":  [
+                                                              {
+                                                                  "name":  "Arduino Mock"
+                                                              }
+                                                          ],
+                                               "toolsDependencies":  [
+
+                                                                     ],
+                                               "checksum":  "SHA-256:62BDD1DF8715B1274CC67B4AA4A6A762949F17002751DBDBD4EAEC0828ED24A2",
+                                               "size":  "227"
+                                           }
+                                       ],
+                         "tools":  [
+
+                                   ]
+                     }
+                 ]
+}
